@@ -15,6 +15,9 @@ const buttonVariants = cva(
         secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
+        constitution: "bg-constitution-saffron text-white hover:bg-constitution-saffron/90 shadow-md",
+        "constitution-outline": "border-2 border-constitution-saffron text-constitution-saffron bg-transparent hover:bg-constitution-saffron hover:text-white",
+        hero: "bg-gradient-to-r from-constitution-saffron to-constitution-navy text-white hover:from-constitution-saffron/90 hover:to-constitution-navy/90 shadow-lg",
       },
       size: {
         default: "h-10 px-4 py-2",
